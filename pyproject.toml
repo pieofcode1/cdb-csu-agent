@@ -1,0 +1,21 @@
+[project]
+name = "cdb-csu-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "azure-ai-agents==1.2.0b1",
+    "azure-identity>=1.24.0",
+    "azure-mgmt-consumption>=10.0.0",
+    "azure-mgmt-cosmosdb>=9.8.0",
+    "azure-mgmt-monitor>=7.0.0",
+    "azure-mgmt-resource>=24.0.0",
+    "azure-monitor-query>=2.0.0",
+    "mcp>=1.14.0",
+    "openai>=1.102.0",
+    "openai-agents>=0.2.9",
+    "pydantic>=2.11.7",
+    "python-dotenv>=1.1.1",
+    "semantic-kernel>=1.36.0",
+]
